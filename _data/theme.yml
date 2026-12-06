@@ -5,7 +5,6 @@
 ##########
 # LOOK
 #
-theme-style: modern       # modern / museum
 color-mode-toggle: true   # light / dark switch in navbar
 view-mode-toggle: true    # grid / list switch on Browse & Search (default: true)
 default-view: grid        # initial layout for Browse & Search: grid / list (default: grid)
